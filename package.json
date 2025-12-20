@@ -1,23 +1,25 @@
 {
-  "name": "parcel-project-template",
-  "version": "2.0.0",
+  "name": "event-team-project",
+  "version": "1.0.0",
   "description": "",
-  "homepage": "https://goitacademy.github.io/parcel-project-template",
   "scripts": {
-    "start": "parcel src/*.html",
-    "build": "parcel build src/*.html --public-url /parcel-project-template/"
+    "dev": "npx parcel src/index.html",
+    "build": "parcel build src/index.html --public-url /event-team-project/",
+    "predeploy": "npm run build",
+    "deploy": "gh-pages -d dist"
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/goitacademy/parcel-project-template.git"
+    "url": "git+https://github.com/LevDer2/event-team-project.git"
   },
   "keywords": [],
-  "author": "Alexander Repeta <alexander.repeta@gmail.com>",
+  "author": "Lev Derevyanchuck <levderevyanchuk@gmail.com>, Mykola Fok <>",
   "license": "ISC",
   "bugs": {
-    "url": "https://github.com/goitacademy/parcel-project-template/issues"
+    "url": "https://github.com/LevDer2/event-team-project/issues"
   },
   "dependencies": {
+    "gh-pages": "^6.3.0",
     "modern-normalize": "^1.1.0",
     "sass": "^1.97.0"
   },
